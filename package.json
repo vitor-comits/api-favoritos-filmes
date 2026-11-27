@@ -1,0 +1,16 @@
+{
+  "name": "api-favoritos-filmes",
+  "version": "1.0.0",
+  "description": "API Serverless para gerenciamento de favoritos de filmes no Vercel com MongoDB Atlas",
+  "main": "api/favoritos.js",
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev",
+    "test": "node scripts/test-api.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.3.0"
+  }
+}
