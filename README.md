@@ -2,6 +2,8 @@
 
 API serverless desenvolvida para deploy na **Vercel** integrada com **MongoDB Atlas** para persistência de dados.
 
+- **URL em Produção**: `https://api-favoritos-filmes.vercel.app`
+
 ---
 
 ## ⚙️ Variáveis de Ambiente
